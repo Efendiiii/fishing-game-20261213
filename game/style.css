@@ -1,0 +1,27 @@
+/* LANTERN TIDE — page chrome. The game itself is the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0a1420; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
+main { text-align: center; }
+canvas {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  background: #0a2038;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+canvas:focus { outline: 2px solid #ffd890; outline-offset: 2px; }
+.help {
+  color: #9aa8b8;
+  font-size: 14px;
+  margin: 10px 0 0;
+  padding: 0 12px;
+}
