@@ -1,8 +1,8 @@
 # LANTERN TIDE
 
-[![Competition](https://img.shields.io/badge/make.fun-Best%20Fishing%20Game-blue)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![Reward](https://img.shields.io/badge/reward-%24100-green)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![Status](https://img.shields.io/badge/status-submitted-brightgreen)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Efendiiii/fishing-game-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Efendiiii/fishing-game-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 One day of fishing on the old pier — dusk to lantern-light. Cast a line
 into sunset water, watch the bobber, hook the bite, and fight the fish
